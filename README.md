@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9/jzc7kz55rz-ui/dog-yelp-review/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9)
 [![reward](https://make.fun/badge/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9/jzc7kz55rz-ui/dog-yelp-review/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9)
 
-A tiny Python program that writes one original line to /output/entry.txt, entered in make.fun's "A Dog's One-Line Yelp Review" bounty. The line: "Five stars. The vet smelled like fear and biscuits, poked my butt, then gave me a treat for not biting him. Would let him poke me again — for biscuits."
+One original funny Yelp review written by a dog, written out by a tiny Python program to /output/entry.txt. Entered in make.fun's "A Dog's One-Line Yelp Review" bounty.
 
-## Run it
+Run it:
 
 ```sh
 python3 main.py
