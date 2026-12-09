@@ -1,7 +1,7 @@
 import os
 
 ENTRY = 'Five stars. The vet smelled like fear and biscuits, poked my butt, then gave me a treat for not biting him. Would let him poke me again — for biscuits.'
-MAX_CHARS = 200  # the gate accepts 1..200 characters
+MAX_CHARS = 200  # the gate accepts 1..200 characters of UTF-8 text in /output/entry.txt
 
 
 def entry_text():
